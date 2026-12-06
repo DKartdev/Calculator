@@ -1,12 +1,13 @@
 
 
 
-let firstNumber;
-let secondNumber;
-let operator;//this will be on screen
+
+// let secondNumber;
+// let operator;//this will be on screen
 
 ///need to update each variable after
 //mouse clicks and they all need to stay on display
+//how to get my function to put text content in a variable after next click andd the next one
 
 
 
@@ -17,22 +18,46 @@ const cBtn = document.querySelector("#cBtn")
 
 
 
-button.forEach((button) => {
+        let firstNumber =  button.forEach((button) => {
   button.addEventListener('click', function (event) {
     //return alert("hello")
 
-let content = button.textContent
+let contentFirst = button.textContent
 
 //alert(content)
-display.textContent = content
-
+//display.textContent = content
+return contentFirst
   })
 })
 
 
+//
 
+let secondNumber =  button.forEach((button) => {
+  button.addEventListener('click', function (event) {
+    //return alert("hello")
 
+let contentSecond = button.textContent
 
+//alert(content)
+return contentSecond
+
+  })
+})
+
+let operator = button.forEach((button) => {
+  button.addEventListener('click', function (event) {
+    //return alert("hello")
+
+let contentOperator = button.textContent
+
+//alert(content)
+return contentOperator
+
+  })
+})
+
+display.textContent = firstNumber, operator, secondNumber
 
 const add = function (a, b) {
   return a + b;
