@@ -9,7 +9,7 @@
 //mouse clicks and they all need to stay on display
 //how to get my function to put text content in a variable after next click andd the next one
 
-
+//current idea not correct because i do same thig in three seperate variables. no logick there 
 
 const button = document.querySelectorAll(".button")
 const display = document.querySelector(".display")
@@ -25,8 +25,8 @@ const cBtn = document.querySelector("#cBtn")
 let contentFirst = button.textContent
 
 //alert(content)
-//display.textContent = content
-return contentFirst
+display.textContent = contentFirst
+//return contentFirst
   })
 })
 
@@ -38,9 +38,9 @@ let secondNumber =  button.forEach((button) => {
     //return alert("hello")
 
 let contentSecond = button.textContent
-
+display.textContent = contentSecond
 //alert(content)
-return contentSecond
+//return contentSecond
 
   })
 })
@@ -50,9 +50,9 @@ let operator = button.forEach((button) => {
     //return alert("hello")
 
 let contentOperator = button.textContent
-
+display.textContent = contentOperator
 //alert(content)
-return contentOperator
+//return contentOperator
 
   })
 })
