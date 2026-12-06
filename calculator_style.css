@@ -3,13 +3,14 @@
   justify-content: center;
   align-items: center;
   flex-direction: column;
-
-  height: 50vh;
+border: 2px solid rgba(36, 34, 34, 0.158);
+  height: 100vh;
 }
 
 .button-container {
   display: flex;
   flex-direction: row;
+    
 }
 
 .fifth.line {
@@ -19,18 +20,21 @@
 .button {
   height: 40px;
   width: 40px;
-  border: 5px solid red;
+  border: 2px solid rgba(64, 62, 62, 0.158);
   text-align: center;
   align-content: center;
-  
+   background-color:rgb(249, 196, 155);
+   border-radius: 25px;
+   
 }
 
 .display {
   height: 40px;
-  width: 240px;
-  border: 5px solid red;
+  width: 215px;
+  border: 2px solid rgba(64, 62, 62, 0.158);
   color: black;
   font-size: medium;
+   background-color:rgb(246, 224, 224)
 }
 
 #equals {
@@ -38,3 +42,8 @@
   
 }
 
+
+body{
+
+    background-color: rgb(253, 132, 132);
+}
