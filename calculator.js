@@ -5,7 +5,8 @@ let firstNumber;
 let secondNumber;
 let operator;//this will be on screen
 
-
+///need to update each variable after
+//mouse clicks and they all need to stay on display
 
 
 
@@ -13,21 +14,6 @@ const button = document.querySelectorAll(".button")
 const display = document.querySelector(".display")
 
 const cBtn = document.querySelector("#cBtn")
-//click on a button show what was clicked on display 
-
-
-
-
-// function buttonClick(){
-
-//  //return display.textContent = cBtn.value
-
-// // return alert("hello")
-
-// }
-
-
-// button.addEventListener("click", buttonClick)
 
 
 
