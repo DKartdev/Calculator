@@ -3,8 +3,10 @@
   justify-content: center;
   align-items: center;
   flex-direction: column;
-border: 2px solid rgba(36, 34, 34, 0.158);
-  height: 100vh;
+border: 5px solid rgba(36, 34, 34, 0.158);
+ border-radius: 25px;
+  height: 50vh;
+  width: 300px;
 }
 
 .button-container {
@@ -18,8 +20,8 @@ border: 2px solid rgba(36, 34, 34, 0.158);
   flex-direction: column;
 }
 .button {
-  height: 40px;
-  width: 40px;
+  height: 50px;
+  width: 50px;
   border: 2px solid rgba(64, 62, 62, 0.158);
   text-align: center;
   align-content: center;
@@ -29,12 +31,13 @@ border: 2px solid rgba(36, 34, 34, 0.158);
 }
 
 .display {
-  height: 40px;
-  width: 215px;
+  height: 50px;
+  width: 250px;
   border: 2px solid rgba(64, 62, 62, 0.158);
   color: black;
   font-size: medium;
-   background-color:rgb(246, 224, 224)
+   background-color:rgb(246, 224, 224);
+   margin-bottom:10px
 }
 
 #equals {
@@ -46,4 +49,10 @@ border: 2px solid rgba(36, 34, 34, 0.158);
 body{
 
     background-color: rgb(253, 132, 132);
+    
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
 }

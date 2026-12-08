@@ -5,59 +5,80 @@
 // let secondNumber;
 // let operator;//this will be on screen
 
-///need to update each variable after
-//mouse clicks and they all need to stay on display
-//how to get my function to put text content in a variable after next click andd the next one
 
-//current idea not correct because i do same thig in three seperate variables. no logick there 
 
+//first click first number then after operator is 
+// clicked its second number and after eaqul sign give 
+// function related to operator 
 const button = document.querySelectorAll(".button")
 const display = document.querySelector(".display")
 
 const cBtn = document.querySelector("#cBtn")
 
+let secondNumber = 1 
+let operator = "%"
+// everytime button is clicked return value clicked
 
 
-        let firstNumber =  button.forEach((button) => {
-  button.addEventListener('click', function (event) {
-    //return alert("hello")
 
-let contentFirst = button.textContent
+let number = function(){
+    button.forEach((button) => {
+button.addEventListener('click', function (event) {
+//return alert("hello")
 
+ let    numberOne = button.textContent
+ 
+ display.textContent = numberOne
+
+
+
+//display.textContent = contentFirst 
 //alert(content)
-display.textContent = contentFirst
+//display.textContent = contentFirst
 //return contentFirst
   })
 })
 
+}
+
+function startButton(){
+    if (document.querySelectorAll(".button").clicked == true){
+    firstNumber()
+}
+}
+
+
+
+
 
 //
 
-let secondNumber =  button.forEach((button) => {
-  button.addEventListener('click', function (event) {
-    //return alert("hello")
+// let secondNumber =  button.forEach((button) => {
+//   button.addEventListener('click', function (event) {
+//     //return alert("hello")
 
-let contentSecond = button.textContent
-display.textContent = contentSecond
-//alert(content)
-//return contentSecond
+// let contentSecond = button.textContent
+// display.textContent = contentSecond
+// //alert(content)
+// //return contentSecond
 
-  })
-})
+//   })
+// })
 
-let operator = button.forEach((button) => {
-  button.addEventListener('click', function (event) {
-    //return alert("hello")
+// let operator = button.forEach((button) => {
+//   button.addEventListener('click', function (event) {
+//     //return alert("hello")
 
-let contentOperator = button.textContent
-display.textContent = contentOperator
-//alert(content)
-//return contentOperator
+// let contentOperator = button.textContent
+// display.textContent = contentOperator
+// //alert(content)
+// //return contentOperator
 
-  })
-})
+//   })
+// })
 
-display.textContent = firstNumber, operator, secondNumber
+
+
 
 const add = function (a, b) {
   return a + b;
