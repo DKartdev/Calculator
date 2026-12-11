@@ -21,61 +21,22 @@ let operator = "%"
 
 
 
-let number = function(){
-    button.forEach((button) => {
+
+
+
+let firstNumber = button.forEach((button) => {
 button.addEventListener('click', function (event) {
-//return alert("hello")
-
- let    numberOne = button.textContent
  
- display.textContent = numberOne
+
+display.textContent = button.textContent
 
 
 
-//display.textContent = contentFirst 
-//alert(content)
-//display.textContent = contentFirst
-//return contentFirst
+
   })
 })
 
-}
 
-function startButton(){
-    if (document.querySelectorAll(".button").clicked == true){
-    firstNumber()
-}
-}
-
-
-
-
-
-//
-
-// let secondNumber =  button.forEach((button) => {
-//   button.addEventListener('click', function (event) {
-//     //return alert("hello")
-
-// let contentSecond = button.textContent
-// display.textContent = contentSecond
-// //alert(content)
-// //return contentSecond
-
-//   })
-// })
-
-// let operator = button.forEach((button) => {
-//   button.addEventListener('click', function (event) {
-//     //return alert("hello")
-
-// let contentOperator = button.textContent
-// display.textContent = contentOperator
-// //alert(content)
-// //return contentOperator
-
-//   })
-// })
 
 
 
