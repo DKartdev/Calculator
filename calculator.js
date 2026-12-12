@@ -14,27 +14,44 @@ const button = document.querySelectorAll(".button")
 const display = document.querySelector(".display")
 
 const cBtn = document.querySelector("#cBtn")
-
+//let firstNumber = 0;
 let secondNumber = 1 
 let operator = "%"
 // everytime button is clicked return value clicked
 
 
+// document.querySelector('.button')
+//   .addEventListener('click', event => {
+//     let target = event.target;
+//     if (target.matches('button')) {
+//       let value = target.innerHTML
+  
+//       document.querySelector('.display').value += value
+//     }
+//   });
 
 
 
 
 let firstNumber = button.forEach((button) => {
 button.addEventListener('click', function (event) {
- 
 
-display.textContent = button.textContent
-
-
+  display.textContent += button.textContent//adds clicked value 
+    //firstNumber = display.textContent
 
 
+    console.log(firstNumber)
+ })
   })
-})
+  
+
+
+
+
+
+
+
+
 
 
 
